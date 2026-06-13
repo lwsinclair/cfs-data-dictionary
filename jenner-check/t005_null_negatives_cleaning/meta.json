@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_null_negatives_cleaning",
+  "source_file": "scripts/prepare-cfs-for-nsrr.sas",
+  "source_blob_sha": "57aae1a68c2df8e9c0396057cf61df948717526c",
+  "source_commit": "0704b50feed52418458025fd0e7f023b7f49a4a7",
+  "tier": "real_data",
+  "notes": "Verbatim three-array systematic-cleaning step (lines 391-411): numeric null_negatives (any value < 0 -> missing), character null_negatives_charray (sentinel codes -1/-2/-8/-9/-333/-999/-1010 -> blank), and null_negative1_array (only -1 -> missing). Upstream the variable lists come from a cleaning-spec CSV (PROC SQL select into, lines 360-372) and a literal %let (lines 378-389); this bundle defines the three lists with %let using representative upstream variable names (nowsmoke/moncigs/monsnor, whenpsg, nodrinks/actplay/dochest) and supplies a 5-row mock. The array logic is unchanged."
+}

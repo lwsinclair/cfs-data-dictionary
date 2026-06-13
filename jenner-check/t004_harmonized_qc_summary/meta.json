@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_harmonized_qc_summary",
+  "source_file": "scripts/prepare-cfs-for-nsrr.sas",
+  "source_blob_sha": "57aae1a68c2df8e9c0396057cf61df948717526c",
+  "source_commit": "0704b50feed52418458025fd0e7f023b7f49a4a7",
+  "tier": "real_data",
+  "notes": "Verbatim post-harmonization QC checks: PROC MEANS over the ten continuous nsrr_* variables (lines 888-900) and PROC FREQ over the seven categorical nsrr_* variables (lines 919-927). Autoexec supplies a 5-row mock of cfs_visit5_harmonized with the nsrr_* column names and types these procedures read. The PROC UNIVARIATE histogram step (lines 903-915) is not included; the MEANS and FREQ checks are shown verbatim."
+}

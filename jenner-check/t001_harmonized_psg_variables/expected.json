@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-13T19:18:05.267109Z",
+  "_captured_run_id": "r_019ec26b3b9d7693aa75fe2c383e9daf",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote alldata_obfclean_all_final (5 rows, 18 columns).",
+    "NOTE: Wrote cfs_visit5_harmonized (5 rows, 19 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 10 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

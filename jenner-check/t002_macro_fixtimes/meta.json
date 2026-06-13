@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_macro_fixtimes",
+  "source_file": "scripts/prepare-cfs-for-nsrr.sas",
+  "source_blob_sha": "57aae1a68c2df8e9c0396057cf61df948717526c",
+  "source_commit": "0704b50feed52418458025fd0e7f023b7f49a4a7",
+  "tier": "real_data",
+  "notes": "Verbatim %fixtimes macro (lines 553-562) plus its four upstream callers (DAYSLP/DAYWAKE lines 604-605; ENDSLP/ENDWAKE lines 634-635), invoked together in one DATA step. The macro converts 24-hour clock times stored as integers (2230 -> 22:30, 30 -> 0:30, 5 -> 0:05) into SAS time values via reverse/substr/input. Autoexec supplies a 5-row mock of the integer time columns the upstream callers read. Macro definition and call signatures unchanged."
+}

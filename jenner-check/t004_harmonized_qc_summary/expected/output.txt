@@ -1,0 +1,61 @@
+                                                  The MEANS Procedure
+
+ Variable                    N            Mean        Std Dev         Minimum         Maximum
+ --------------------------------------------------------------------------------------------
+ nsrr_age                    5      51.2000000     32.0265515       8.0000000      90.0000000
+ nsrr_bmi                    5      25.6400000      5.0559866      17.9000000      31.2000000
+ nsrr_bp_systolic            5     128.4000000     18.4065206     104.0000000     150.0000000
+ nsrr_bp_diastolic           5      80.0000000     10.0000000      66.0000000      90.0000000
+ nsrr_ahi_hp3u               5       6.1140000      5.4317612       0.6000000      14.3700000
+ nsrr_ahi_hp3r_aasm15        5       4.9640000      4.3048438       0.4500000      11.3200000
+ nsrr_ahi_hp4u_aasm15        5       5.1700000      4.6661708       0.4500000      12.3400000
+ nsrr_ahi_hp4r               5       4.2020000      3.8038428       0.3000000       9.9700000
+ nsrr_ttldursp_f1            5     383.2000000     24.8007056     355.0000000     410.5000000
+ nsrr_phrnumar_f1            5      15.3000000     11.4273794       3.1000000      30.5000000
+ --------------------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                           Cumulative    Cumulative
+nsrr_age_gt89    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+no                       4     80.00            4        80.00
+yes                      1     20.00            5       100.00
+
+                                      Cumulative    Cumulative
+nsrr_sex    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+female              2     40.00            2        40.00
+male                3     60.00            5       100.00
+
+                                                       Cumulative    Cumulative
+nsrr_race                    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------------
+black or african american            2     40.00            2        40.00
+multiple                             1     20.00            3        60.00
+white                                2     40.00            5       100.00
+
+                                                    Cumulative    Cumulative
+nsrr_ethnicity            Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------------
+hispanic or latino                2     40.00            2        40.00
+not hispanic or latino            3     60.00            5       100.00
+
+                                                 Cumulative    Cumulative
+nsrr_current_smoker    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------
+no                             3     60.00            3        60.00
+yes                            2     40.00            5       100.00
+
+                                              Cumulative    Cumulative
+nsrr_ever_smoker    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------
+no                          3     60.00            3        60.00
+yes                         2     40.00            5       100.00
+
+                                             Cumulative    Cumulative
+nsrr_flag_spsw     Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+full scoring               3     60.00            3        60.00
+sleep/wake only            1     20.00            4        80.00
+unknown                    1     20.00            5       100.00

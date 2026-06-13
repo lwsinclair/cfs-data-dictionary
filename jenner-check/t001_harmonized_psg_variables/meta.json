@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_harmonized_psg_variables",
+  "source_file": "scripts/prepare-cfs-for-nsrr.sas",
+  "source_blob_sha": "57aae1a68c2df8e9c0396057cf61df948717526c",
+  "source_commit": "0704b50feed52418458025fd0e7f023b7f49a4a7",
+  "tier": "real_data",
+  "notes": "Verbatim harmonization step (lines 735-880): nsrr_age/age_gt89/sex/race/ethnicity/bmi/bp/current_smoker/ever_smoker/ahi/ttldursp/phrnumar/flag_spsw derivation with SAS formats and final KEEP. Autoexec supplies a 5-row mock of the cleaned visit-5 source (alldata_obfclean_all_final) with the source column names and types the step reads; the BWH network-share input is not in the repo. Harmonization logic unchanged."
+}

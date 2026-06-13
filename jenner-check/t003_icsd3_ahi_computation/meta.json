@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_icsd3_ahi_computation",
+  "source_file": "scripts/prepare-cfs-for-nsrr.sas",
+  "source_blob_sha": "57aae1a68c2df8e9c0396057cf61df948717526c",
+  "source_commit": "0704b50feed52418458025fd0e7f023b7f49a4a7",
+  "tier": "real_data",
+  "notes": "Verbatim race recode (line 581) and the twelve ICSD3 apnea-hypopnea index formulas (lines 584-597, ahi_a/o/c at 3% and 4% desaturation, REM/NREM and best/all-arousal variants) plus the central/obstructive event ratios (lines 599-600). Autoexec supplies a 5-row mock of the scored PSG event-count columns and total sleep period (slpprdp) the formulas read. The verbatim age-category ladder (lines 569-579) is intentionally not included in this bundle because it uses the =< operator spelling; the AHI and race logic shown here is exactly as written upstream."
+}
